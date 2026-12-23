@@ -1,4 +1,7 @@
-# GOLEX
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/golex-fi/.github/main/profile/logo-dark.png">
+  <img alt="GOLEX" src="https://raw.githubusercontent.com/golex-fi/.github/main/profile/logo-light.png" width="280">
+</picture>
 
 On-chain fantasy football on Arbitrum.
 
